@@ -5,7 +5,6 @@ import SmoothScroll from "@/components/SmoothScroll";
 import AudioPlayer from "@/components/AudioPlayer";
 import JsonLd from "@/components/JsonLd";
 import GrainOverlay from "@/components/GrainOverlay";
-import CustomCursor from "@/components/CustomCursor";
 import { Toaster } from "sonner";
 
 const inter = Inter({
@@ -84,7 +83,6 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${cormorant.variable}`}>
       <body className={inter.className}>
-        <CustomCursor />
         <GrainOverlay />
         <JsonLd />
         <SmoothScroll>

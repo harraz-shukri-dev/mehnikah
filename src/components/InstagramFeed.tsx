@@ -43,6 +43,7 @@ export default function InstagramFeed() {
                 alt="Instagram Photo"
                 width={400}
                 height={400}
+                sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 className={styles.image}
               />
               <div className={styles.overlay}>

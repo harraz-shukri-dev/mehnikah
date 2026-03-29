@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import Lightbox from "yet-another-react-lightbox";
 import Captions from "yet-another-react-lightbox/plugins/captions";
@@ -34,10 +34,16 @@ export default function PortfolioClient({ photos }: PortfolioClientProps) {
   const [filter, setFilter] = useState("all");
   
   const [emblaRef, emblaApi] = useEmblaCarousel({ 
-    align: "start", 
+    align: "center", 
     loop: false,
     dragFree: true
   });
+
+  useEffect(() => {
+    if (emblaApi) {
+      emblaApi.scrollTo(0);
+    }
+  }, [filter, emblaApi]);
 
   const scrollPrev = useCallback(() => {
     if (emblaApi) emblaApi.scrollPrev();
@@ -113,6 +119,7 @@ export default function PortfolioClient({ photos }: PortfolioClientProps) {
                         alt={photo.title}
                         width={800}
                         height={1200}
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 28vw"
                         className={styles.slideImage}
                       />
                       <div className={styles.slideOverlay}>

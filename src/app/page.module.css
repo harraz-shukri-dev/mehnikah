@@ -46,12 +46,22 @@
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
 }
 
-.heroTitle {
-  font-size: clamp(3rem, 10vw, 6rem);
+.heroTitleWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Small gap between lines */
+  margin-bottom: 40px;
+}
+
+.heroTitle, .heroTitleSub {
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
   font-family: var(--font-serif);
   line-height: 1.1;
-  margin-bottom: 40px;
   text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  padding: 0 20px;
+  color: inherit;
+  font-style: normal;
+  font-weight: 500;
 }
 
 .heroTitle span {
@@ -248,12 +258,42 @@
   .nicheGrid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .editingGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .editingLabel {
+    max-width: 100%;
+    margin: 0 auto;
+  }
 }
 
 @media (max-width: 768px) {
   .heroActions {
     flex-direction: column;
     align-items: center;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .primaryBtn, .secondaryBtn {
+    width: 100%;
+  }
+
+  .heroTitleWrapper {
+    margin-bottom: 30px;
+  }
+
+  .heroTitle, .heroTitleSub {
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
+  }
+
+  .editingSection {
+    padding: 80px 0;
   }
 }
 
@@ -264,5 +304,10 @@
   
   .nicheImageWrapper {
     height: 350px;
+  }
+
+  .heroSubtitle {
+    font-size: 0.8rem;
+    letter-spacing: 3px;
   }
 }

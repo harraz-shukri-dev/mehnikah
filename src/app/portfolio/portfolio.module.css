@@ -78,19 +78,17 @@
 .embla__container {
   display: flex;
   gap: 30px;
-  padding: 0 50vw; /* To center and have bleed */
-  margin-left: -50vw;
 }
 
 .embla__slide {
-  flex: 0 0 32%;
+  flex: 0 0 28%;
   min-width: 0;
   position: relative;
 }
 
 .slideInner {
   position: relative;
-  height: 600px;
+  height: 520px;
   border-radius: var(--radius);
   overflow: hidden;
   cursor: pointer;
@@ -178,22 +176,27 @@
 
 @media (max-width: 1200px) {
   .embla__slide {
-    flex: 0 0 45%;
+    flex: 0 0 40%;
+  }
+  
+  .slideInner {
+    height: 480px;
   }
 }
 
 @media (max-width: 900px) {
   .embla__slide {
-    flex: 0 0 70%;
+    flex: 0 0 65%;
   }
   
   .slideInner {
-    height: 500px;
+    height: 450px;
   }
   
   .navBtn {
     width: 45px;
     height: 45px;
+    display: none; /* Hide nav buttons on touch devices if preferred, or just keep them */
   }
 }
 

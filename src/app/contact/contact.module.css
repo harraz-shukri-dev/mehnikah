@@ -129,10 +129,25 @@
     grid-template-columns: 1fr;
     gap: 60px;
   }
+
+  .contactSection {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+
+  .submitBtn {
+    width: 100%;
+    align-self: stretch;
+  }
 }
 
 @media (max-width: 576px) {
-  .formRow {
-    grid-template-columns: 1fr;
+  .infoTitle {
+    font-size: 1.5rem;
   }
 }

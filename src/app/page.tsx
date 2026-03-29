@@ -49,6 +49,7 @@ export default function Home() {
           alt="Wedding Photography"
           fill
           priority
+          sizes="100vw"
           className={styles.heroImage}
         />
         <div className={styles.heroContent}>
@@ -61,9 +62,14 @@ export default function Home() {
             MEHNIKAH PHOTOGRAPHY
           </motion.p>
           <HandDrawnIcons type="heart" className={styles.heroHeart} />
-          <SplitText className={styles.heroTitle} delay={0.2}>
-            Guratan memori antara dua hati
-          </SplitText>
+          <div className={styles.heroTitleWrapper}>
+            <SplitText className={styles.heroTitle} delay={0.2}>
+              Guratan Memori
+            </SplitText>
+            <SplitText className={styles.heroTitleSub} delay={0.5}>
+              antara dua hati
+            </SplitText>
+          </div>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -104,6 +110,7 @@ export default function Home() {
                     src={niche.image}
                     alt={niche.title}
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className={styles.nicheImage}
                     loading="lazy"
                   />
