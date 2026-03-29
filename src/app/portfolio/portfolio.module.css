@@ -1,0 +1,208 @@
+.header {
+  padding: 160px 0 80px;
+  text-align: center;
+  background-color: var(--bg-secondary);
+}
+
+.title {
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-family: var(--font-serif);
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  font-style: italic;
+  font-family: var(--font-serif);
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.filterBar {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 8px 20px;
+  border: 1px solid rgba(61, 43, 31, 0.1);
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+  color: var(--text-secondary);
+}
+
+.filterBtn:hover {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+}
+
+.active {
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+}
+
+.activeIndicator {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--text-primary);
+  z-index: -1;
+}
+
+/* Carousel Styles */
+.carouselSection {
+  padding: 100px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.carouselContainer {
+  position: relative;
+}
+
+.embla {
+  overflow: hidden;
+  width: 100%;
+}
+
+.embla__container {
+  display: flex;
+  gap: 30px;
+  padding: 0 50vw; /* To center and have bleed */
+  margin-left: -50vw;
+}
+
+.embla__slide {
+  flex: 0 0 32%;
+  min-width: 0;
+  position: relative;
+}
+
+.slideInner {
+  position: relative;
+  height: 600px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slideInner:hover {
+  transform: scale(1.02);
+}
+
+.slideImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.slideInner:hover .slideImage {
+  transform: scale(1.05);
+}
+
+.slideOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(61, 43, 31, 0.8), rgba(61, 43, 31, 0));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.slideInner:hover .slideOverlay {
+  opacity: 1;
+}
+
+.slideTitle {
+  color: var(--bg-primary);
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.slideCategory {
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 60px;
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.navBtn:hover {
+  background-color: var(--accent);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev {
+  left: 30px;
+}
+
+.next {
+  right: 30px;
+}
+
+@media (max-width: 1200px) {
+  .embla__slide {
+    flex: 0 0 45%;
+  }
+}
+
+@media (max-width: 900px) {
+  .embla__slide {
+    flex: 0 0 70%;
+  }
+  
+  .slideInner {
+    height: 500px;
+  }
+  
+  .navBtn {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .embla__slide {
+    flex: 0 0 85%;
+  }
+  
+  .slideInner {
+    height: 400px;
+  }
+}

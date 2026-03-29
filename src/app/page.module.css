@@ -1,0 +1,268 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--white);
+  text-align: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(61, 43, 31, 0.4), rgba(61, 43, 31, 0.2));
+  z-index: 10;
+}
+
+.heroImage {
+  object-fit: cover;
+  z-index: 0;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 20;
+}
+
+.heroHeart {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 10px;
+  color: var(--bg-primary);
+  opacity: 0.8;
+}
+
+.heroSubtitle {
+  font-size: 1rem;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.heroTitle {
+  font-size: clamp(3rem, 10vw, 6rem);
+  font-family: var(--font-serif);
+  line-height: 1.1;
+  margin-bottom: 40px;
+  text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.heroTitle span {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.heroActions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.primaryBtn {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  padding: 15px 35px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+}
+
+.primaryBtn:hover {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  opacity: 1;
+}
+
+.secondaryBtn {
+  background-color: transparent;
+  color: var(--white);
+  padding: 15px 35px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: 1px solid var(--white);
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+}
+
+.secondaryBtn:hover {
+  background-color: var(--white);
+  color: var(--text-primary);
+  opacity: 1;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.sectionIcon {
+  width: 40px;
+  height: 40px;
+  margin: 15px auto 0;
+  color: var(--accent);
+}
+
+.sectionSubtitle {
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  color: var(--accent);
+  text-transform: uppercase;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--text-primary);
+}
+
+.nicheGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.nicheCard {
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.nicheCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(61, 43, 31, 0.1);
+}
+
+.nicheImageWrapper {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+}
+
+.nicheImage {
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.nicheCard:hover .nicheImage {
+  transform: scale(1.05);
+}
+
+.nicheContent {
+  padding: 30px;
+  text-align: center;
+}
+
+.nicheIcon {
+  color: var(--accent);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.nicheTitle {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.nicheDescription {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* Before/After Section */
+.editingSection {
+  padding: 120px 0;
+  background-color: var(--bg-primary);
+}
+
+.editingGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.editingLabel {
+  max-width: 450px;
+}
+
+.editingDesc {
+  margin-top: 25px;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.sliderWrapper {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(61, 43, 31, 0.15);
+  background-color: var(--bg-secondary);
+}
+
+.slider {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.quoteSection {
+  background-color: var(--bg-secondary);
+  padding: 120px 0;
+  text-align: center;
+}
+
+.quoteContent blockquote {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-style: italic;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.quoteContent cite {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+@media (max-width: 992px) {
+  .nicheGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroActions {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .nicheGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .nicheImageWrapper {
+    height: 350px;
+  }
+}

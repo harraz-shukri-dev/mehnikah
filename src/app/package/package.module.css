@@ -1,0 +1,147 @@
+.header {
+  padding: 160px 0 80px;
+  text-align: center;
+  background-color: var(--bg-primary);
+}
+
+.title {
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-family: var(--font-serif);
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  font-style: italic;
+  font-family: var(--font-serif);
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.packageSection {
+  padding: 80px 0 120px;
+  background-color: var(--bg-primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background-color: var(--bg-secondary);
+  padding: 50px 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border: 1px solid rgba(61, 43, 31, 0.05);
+  border-radius: var(--radius);
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(61, 43, 31, 0.08);
+}
+
+.highlighted {
+  border: 1px solid var(--accent);
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--accent);
+  color: var(--white);
+  padding: 6px 15px;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.packageName {
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.description {
+  font-size: 0.95rem;
+  margin-bottom: 40px;
+  text-align: center;
+  opacity: 0.8;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 50px;
+  flex-grow: 1;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.check {
+  color: var(--accent);
+}
+
+.highlighted .check {
+  color: var(--accent);
+}
+
+.bookBtn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid var(--text-primary);
+  border-radius: var(--radius);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.highlighted .bookBtn {
+  border-color: var(--bg-primary);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.card:not(.highlighted) .bookBtn:hover {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
